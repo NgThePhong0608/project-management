@@ -28,6 +28,7 @@ use Illuminate\Support\Facades\Route;
 */
 
 Route::redirect('/', '/dashboard');
+Route::inertia('/privacy-policy', 'PrivacyPolicy')->name('privacy.policy');
 
 Route::middleware(['auth', 'verified'])->group(function () {
     Route::get('/dashboard', [DashboardController::class, 'index'])

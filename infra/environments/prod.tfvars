@@ -1,0 +1,15 @@
+# Production environment configuration
+aws_region             = "ap-southeast-1"
+environment            = "prod"
+app_name               = "pm"
+ecs_cluster_name       = "pm-cluster-prod"
+ecs_service_name       = "pm-service-prod"
+ecs_task_family        = "pm-task-prod"
+log_group_name         = "/pm-app/prod"
+dynamodb_table_name    = "chat_messages_prod"
+ssm_env_parameter_name = "/pm-app/prod/env"
+rds_identifier         = "pm-database-prod"
+rds_instance_class     = "db.t3.small"
+ec2_instance_type      = "t3.small"
+sns_display_name       = "PM-Prod-SNS"
+

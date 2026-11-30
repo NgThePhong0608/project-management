@@ -9,8 +9,9 @@
 crash.log
 crash.*.log
 
-# Exclude all .tfvars files
+# Exclude local .tfvars overrides while tracking shared environment defaults
 *.tfvars
+!environments/*.tfvars
 *.tfvars.json
 
 # Ignore override files
