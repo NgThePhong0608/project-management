@@ -1,0 +1,15 @@
+# Staging environment configuration
+aws_region             = "ap-southeast-1"
+environment            = "staging"
+app_name               = "pm"
+ecs_cluster_name       = "pm-cluster-staging"
+ecs_service_name       = "pm-service-staging"
+ecs_task_family        = "pm-task-staging"
+log_group_name         = "/pm-app/staging"
+dynamodb_table_name    = "chat_messages_staging"
+ssm_env_parameter_name = "/pm-app/staging/env"
+rds_identifier         = "pm-database-staging"
+rds_instance_class     = "db.t3.micro"
+ec2_instance_type      = "t3.micro"
+sns_display_name       = "PM-Staging-SNS"
+

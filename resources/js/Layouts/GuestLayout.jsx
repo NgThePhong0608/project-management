@@ -13,6 +13,12 @@ export default function Guest({ children }) {
       <div className="w-full sm:max-w-md mt-6 px-6 py-4 bg-white dark:bg-gray-800 shadow-md overflow-hidden sm:rounded-lg">
         {children}
       </div>
+
+      <div className="mt-6 mb-6 text-xs text-gray-500 dark:text-gray-400">
+        <Link href={route("privacy.policy")} className="hover:underline">
+          Privacy Policy
+        </Link>
+      </div>
     </div>
   );
 }

@@ -241,6 +241,12 @@ export default function Authenticated({ user, header, children }) {
 
           {/* Page Content - clean without double padding */}
           <main className="flex-1">{children}</main>
+
+          <footer className="border-t border-gray-200 dark:border-gray-800 py-3 px-6 text-center text-xs text-gray-500 dark:text-gray-400">
+            <Link href={route("privacy.policy")} className="hover:underline">
+              Privacy Policy
+            </Link>
+          </footer>
         </div>
       </div>
 
